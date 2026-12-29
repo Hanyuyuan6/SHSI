@@ -2,6 +2,8 @@
 
 Published paper: [Generalized sparse Hadamard single-pixel Imaging](https://doi.org/10.1364/OE.576533) (Optics Express, 2025).
 
+First author: [Yuyuan Han](https://hanyuyuan6.github.io/)
+
 ## Overview
 
 This repository presents a comprehensive framework for **Sparse Hadamard Single-Pixel Imaging (SHSI)** utilizing the $H_{64}$ Hadamard basis. The implementation encompasses:
